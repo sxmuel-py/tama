@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #ffffff;
+  --card: #111111;
+  --card-2: #181115;
+  --muted: #b7b0ac;
+  --line: rgba(255, 255, 255, 0.08);
+  --brand: #ff7a1a;
+  --brand-soft: #ffb347;
+  --wine: #5c0f13;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(118, 28, 19, 0.35), transparent 28%),
+    linear-gradient(180deg, #060606 0%, #090909 50%, #040404 100%);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(24, 24, 24, 0.95), rgba(14, 14, 14, 0.98));
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+}
+
+.glass {
+  background: rgba(18, 18, 18, 0.78);
+  backdrop-filter: blur(14px);
+}
+
+.text-muted {
+  color: var(--muted);
+}
+
+.brand-ring {
+  box-shadow:
+    0 0 0 1px rgba(255, 138, 30, 0.16),
+    0 16px 36px rgba(255, 122, 26, 0.18);
+}
+
+.section-noise {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 122, 26, 0.05), transparent 18%),
+    radial-gradient(circle at 80% 30%, rgba(138, 14, 20, 0.12), transparent 22%),
+    linear-gradient(180deg, rgba(9, 9, 9, 0.98), rgba(5, 5, 5, 0.99));
+}
+
+.soft-pattern {
+  background-image:
+    radial-gradient(rgba(255, 122, 26, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-position: 0 0, 16px 16px;
+  background-size: 32px 32px;
+}
